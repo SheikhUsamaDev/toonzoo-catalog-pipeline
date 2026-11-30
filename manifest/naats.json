@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T17:43:24Z",
+  "generated_at": "2026-11-30T18:46:19Z",
   "videos": [
     {
       "video_id": "1vYSv0pgQYE",
@@ -4107,6 +4107,35 @@
       ],
       "reels_eligible": false,
       "added_at": "2026-11-16T15:16:14Z",
+      "source": "youtube"
+    },
+    {
+      "video_id": "1z-vkUC2T20",
+      "title": "OUT NOW! Best of Zain Bhikha Kids Voice Only Compilation",
+      "channel_id": "UCzbemOcDqEhq5TJ6vWzJsvA",
+      "channel_title": "Zain Bhikha Kids",
+      "published_at": "2026-11-24T13:00:32Z",
+      "duration_seconds": 47,
+      "thumbnail_url": "https://i.ytimg.com/vi/1z-vkUC2T20/hqdefault.jpg",
+      "tags": [
+        "Zeebee Kids",
+        "Zeebee",
+        "Zain Bikha",
+        "Cotton Candy Sky",
+        "Childern’s Music",
+        "Educational",
+        "Animated Music",
+        "Islam",
+        "Animation",
+        "Childern",
+        "Singalong",
+        "Music for kids",
+        "Kids education",
+        "Videos for kids",
+        "Family"
+      ],
+      "reels_eligible": false,
+      "added_at": "2026-11-30T18:46:18Z",
       "source": "youtube"
     }
   ]

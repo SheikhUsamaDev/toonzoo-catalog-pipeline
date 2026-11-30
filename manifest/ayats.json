@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T17:43:24Z",
+  "generated_at": "2026-11-30T18:46:19Z",
   "videos": [
     {
       "video_id": "39j8VT3z1qs",
@@ -27825,6 +27825,74 @@
       ],
       "reels_eligible": false,
       "added_at": "2026-11-16T15:16:15Z",
+      "source": "youtube"
+    },
+    {
+      "video_id": "j9sjNoqlJQM",
+      "title": "Rely on Allah | Song from the Kazwa & Bilal Movie",
+      "channel_id": "UC5vfWTTPnKdFp-8s0KbqJhw",
+      "channel_title": "One4Kids (Zaky & Friends)",
+      "published_at": "2026-11-26T22:50:19Z",
+      "duration_seconds": 369,
+      "thumbnail_url": "https://i.ytimg.com/vi/j9sjNoqlJQM/hqdefault.jpg",
+      "tags": [
+        "one4kids",
+        "1 4 kids",
+        "one 4 kids",
+        "zaky",
+        "kazwa",
+        "zaki",
+        "islamic cartoons for kids",
+        "halal cartoons",
+        "no music cartoons",
+        "kids",
+        "arabic",
+        "learn arabic",
+        "nasheed",
+        "islamic songs",
+        "islamic nasheeds",
+        "music free songs for kids",
+        "omar and hana",
+        "zaky quran",
+        "zaky kids cartoons",
+        "one4kids tv"
+      ],
+      "reels_eligible": false,
+      "added_at": "2026-11-30T18:46:19Z",
+      "source": "youtube"
+    },
+    {
+      "video_id": "fhzwTbYKPBY",
+      "title": "Learn the Arabic Alphabet for Kids | Alif Baa Taa with Laith & Layla",
+      "channel_id": "UC5vfWTTPnKdFp-8s0KbqJhw",
+      "channel_title": "One4Kids (Zaky & Friends)",
+      "published_at": "2026-11-23T22:39:48Z",
+      "duration_seconds": 809,
+      "thumbnail_url": "https://i.ytimg.com/vi/fhzwTbYKPBY/hqdefault.jpg",
+      "tags": [
+        "one4kids",
+        "1 4 kids",
+        "one 4 kids",
+        "zaky",
+        "kazwa",
+        "zaki",
+        "islamic cartoons for kids",
+        "halal cartoons",
+        "no music cartoons",
+        "kids",
+        "arabic",
+        "learn arabic",
+        "nasheed",
+        "islamic songs",
+        "islamic nasheeds",
+        "music free songs for kids",
+        "omar and hana",
+        "zaky quran",
+        "zaky kids cartoons",
+        "one4kids tv"
+      ],
+      "reels_eligible": false,
+      "added_at": "2026-11-30T18:46:19Z",
       "source": "youtube"
     }
   ]
