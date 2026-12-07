@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T18:46:19Z",
+  "generated_at": "2026-12-07T18:51:02Z",
   "videos": [
     {
       "video_id": "UkMgtPNPdvM",
@@ -27261,6 +27261,80 @@
       ],
       "reels_eligible": false,
       "added_at": "2026-11-30T18:46:18Z",
+      "source": "youtube"
+    },
+    {
+      "video_id": "XhiCkvc6Eog",
+      "title": "The 12 Days of Christmas with Oscar & The Grinch 💚 #sesamestreet",
+      "channel_id": "UCoookXUzPciGrEZEXmh4Jjg",
+      "channel_title": "Sesame Street",
+      "published_at": "2026-12-05T12:30:24Z",
+      "duration_seconds": 156,
+      "thumbnail_url": "https://i.ytimg.com/vi/XhiCkvc6Eog/hqdefault.jpg",
+      "tags": [
+        "cookie monster",
+        "sesame street",
+        "christmas songs for kids",
+        "sesame street holiday songs",
+        "oscar the grouch",
+        "sesame street christams songs",
+        "sesame street christmas",
+        "elmo",
+        "the grinch",
+        "dr suess",
+        "sesame street grinch",
+        "elmo songs",
+        "elmo christmas"
+      ],
+      "reels_eligible": false,
+      "added_at": "2026-12-07T18:51:01Z",
+      "source": "youtube"
+    },
+    {
+      "video_id": "SJ8cc9A_Acw",
+      "title": "Santa's Sleigh Song (Wheels on the Bus Remix) #sesamestreet",
+      "channel_id": "UCoookXUzPciGrEZEXmh4Jjg",
+      "channel_title": "Sesame Street",
+      "published_at": "2026-12-03T12:30:33Z",
+      "duration_seconds": 141,
+      "thumbnail_url": "https://i.ytimg.com/vi/SJ8cc9A_Acw/hqdefault.jpg",
+      "tags": [],
+      "reels_eligible": false,
+      "added_at": "2026-12-07T18:51:01Z",
+      "source": "youtube"
+    },
+    {
+      "video_id": "60uahYsxiUU",
+      "title": "12 Days of Christmas with Elmo, The Grinch, & Oscar 💚 🎄 | Sesame Street Songs",
+      "channel_id": "UCoookXUzPciGrEZEXmh4Jjg",
+      "channel_title": "Sesame Street",
+      "published_at": "2026-12-02T14:30:18Z",
+      "duration_seconds": 159,
+      "thumbnail_url": "https://i.ytimg.com/vi/60uahYsxiUU/hqdefault.jpg",
+      "tags": [
+        "sesame street songs",
+        "sesame street elmo",
+        "sesame street",
+        "christmas songs for kids",
+        "sesame street christmas",
+        "elmo christmas",
+        "christmas songs",
+        "elmo songs",
+        "sesame street compilation",
+        "sesame street songs compilation",
+        "sesame street holiday songs",
+        "elmo video",
+        "holiday songs for kids",
+        "holiday compilation",
+        "elmos world full episodes",
+        "sesame street holidays",
+        "elmos world",
+        "holiday songs compilation",
+        "the grinch",
+        "grinch movie"
+      ],
+      "reels_eligible": false,
+      "added_at": "2026-12-07T18:51:01Z",
       "source": "youtube"
     }
   ]
