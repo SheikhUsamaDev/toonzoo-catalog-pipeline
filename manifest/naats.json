@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T01:02:24Z",
+  "generated_at": "2026-12-21T14:39:31Z",
   "videos": [
     {
       "video_id": "1vYSv0pgQYE",
@@ -4165,6 +4165,64 @@
       ],
       "reels_eligible": false,
       "added_at": "2026-12-15T01:02:24Z",
+      "source": "youtube"
+    },
+    {
+      "video_id": "WS0rFlznzPQ",
+      "title": "All their favourites, all in one place!",
+      "channel_id": "UCzbemOcDqEhq5TJ6vWzJsvA",
+      "channel_title": "Zain Bhikha Kids",
+      "published_at": "2026-12-21T13:30:18Z",
+      "duration_seconds": 78,
+      "thumbnail_url": "https://i.ytimg.com/vi/WS0rFlznzPQ/hqdefault.jpg",
+      "tags": [
+        "Zeebee Kids",
+        "Zeebee",
+        "Zain Bikha",
+        "Cotton Candy Sky",
+        "Childern’s Music",
+        "Educational",
+        "Animated Music",
+        "Islam",
+        "Animation",
+        "Childern",
+        "Singalong",
+        "Music for kids",
+        "Kids education",
+        "Videos for kids",
+        "Family"
+      ],
+      "reels_eligible": false,
+      "added_at": "2026-12-21T14:39:30Z",
+      "source": "youtube"
+    },
+    {
+      "video_id": "_oROce0gnAM",
+      "title": "Little hearts deserve peaceful nights",
+      "channel_id": "UCzbemOcDqEhq5TJ6vWzJsvA",
+      "channel_title": "Zain Bhikha Kids",
+      "published_at": "2026-12-18T13:30:19Z",
+      "duration_seconds": 46,
+      "thumbnail_url": "https://i.ytimg.com/vi/_oROce0gnAM/hqdefault.jpg",
+      "tags": [
+        "Zeebee Kids",
+        "Zeebee",
+        "Zain Bikha",
+        "Cotton Candy Sky",
+        "Childern’s Music",
+        "Educational",
+        "Animated Music",
+        "Islam",
+        "Animation",
+        "Childern",
+        "Singalong",
+        "Music for kids",
+        "Kids education",
+        "Videos for kids",
+        "Family"
+      ],
+      "reels_eligible": false,
+      "added_at": "2026-12-21T14:39:30Z",
       "source": "youtube"
     }
   ]
