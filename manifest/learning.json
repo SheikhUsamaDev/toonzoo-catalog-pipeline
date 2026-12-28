@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T14:39:31Z",
+  "generated_at": "2026-12-28T15:56:23Z",
   "videos": [
     {
       "video_id": "UkMgtPNPdvM",
@@ -27592,6 +27592,70 @@
       ],
       "reels_eligible": false,
       "added_at": "2026-12-21T14:39:31Z",
+      "source": "youtube"
+    },
+    {
+      "video_id": "BbiqC72i9AI",
+      "title": "H is for Holiday #sesamestreet",
+      "channel_id": "UCoookXUzPciGrEZEXmh4Jjg",
+      "channel_title": "Sesame Street",
+      "published_at": "2026-12-26T12:30:14Z",
+      "duration_seconds": 128,
+      "thumbnail_url": "https://i.ytimg.com/vi/BbiqC72i9AI/hqdefault.jpg",
+      "tags": [
+        "sesame street holidays",
+        "elmo christmas",
+        "sesame street christmas",
+        "sesame street",
+        "holidays for kids",
+        "cookie monster",
+        "sesame street songs",
+        "sesame street elmo",
+        "elmos world full episodes",
+        "holiday songs compilation",
+        "holiday songs for kids",
+        "h is for holiday",
+        "holiday compilation",
+        "sesame street episodes",
+        "kwanzaa",
+        "michael b. jordan"
+      ],
+      "reels_eligible": false,
+      "added_at": "2026-12-28T15:56:22Z",
+      "source": "youtube"
+    },
+    {
+      "video_id": "k5KJRlEFu2E",
+      "title": "A Puppy Playdate! 🐶 🐾  #sesamestreet",
+      "channel_id": "UCoookXUzPciGrEZEXmh4Jjg",
+      "channel_title": "Sesame Street",
+      "published_at": "2026-12-24T12:30:22Z",
+      "duration_seconds": 78,
+      "thumbnail_url": "https://i.ytimg.com/vi/k5KJRlEFu2E/hqdefault.jpg",
+      "tags": [
+        "sesame street",
+        "elmo and tango",
+        "elmo puppy",
+        "sesame street elmo",
+        "elmos puppy",
+        "sesame street songs",
+        "elmo songs",
+        "sesame street compilation",
+        "elmo compilation",
+        "elmo video",
+        "sesame street furry friends forever",
+        "elmo gets a puppy",
+        "elmo and puppy",
+        "cookie monster",
+        "sesame street tango",
+        "sesame street full episode",
+        "puppy playdate",
+        "sesame street animals",
+        "elmo new dog tango",
+        "elmo and tango furry friends forever"
+      ],
+      "reels_eligible": true,
+      "added_at": "2026-12-28T15:56:22Z",
       "source": "youtube"
     }
   ]
